@@ -1,4 +1,4 @@
-using CustomizingMarkersInMap.Client;
+using CustomizingMarkersInMap;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 using Syncfusion.Blazor;

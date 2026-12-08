@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates marker rendering and customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a hosted Blazor WebAssembly application. The implementation shows how to display location-based data using markers, customize marker appearance, and bind styling information from a data source. The sample also demonstrates tooltip integration and formatting techniques that help users explore geographic information through interactive map experiences. This project serves as a practical reference for developers building location-aware applications with customizable map markers.
+This sample demonstrates marker rendering and customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a Blazor WebAssembly application (.NET 10). The implementation shows how to display location-based data using markers, customize marker appearance, and bind styling information from a data source. The sample also demonstrates tooltip integration and formatting techniques that help users explore geographic information through interactive map experiences. This project serves as a practical reference for developers building location-aware applications with customizable map markers.
 
 **Examples**: https://blazor.syncfusion.com/demos/maps/marker?theme=bootstrap5  
 
@@ -31,10 +31,10 @@ This sample demonstrates marker rendering and customization using the Syncfusion
 1. Clone or download this repository.
 2. Open the solution file:
 
-   `CustomizingMarkersInMap.sln`
+   `CustomizingMarkersInMap.csproj`
 
 3. Restore NuGet packages.
-4. Set the startup project 
+4. Set `CustomizingMarkersInMap` as the startup project.
 5. Build the solution.
 6. Run the application using `Ctrl+F5`.
 
