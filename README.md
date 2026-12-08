@@ -2,9 +2,9 @@
 
 ## Overview
 
-This sample demonstrates marker rendering and customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a hosted Blazor WebAssembly application. The implementation shows how to display location-based data using markers, customize marker appearance, and bind styling information from a data source. The sample also demonstrates tooltip integration and formatting techniques that help users explore geographic information through interactive map experiences. This project serves as a practical reference for developers building location-aware applications with customizable map markers.
+This sample demonstrates marker rendering and customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a Blazor WebAssembly application (.NET 10). The implementation shows how to display location-based data using markers, customize marker appearance, and bind styling information from a data source. The sample also demonstrates tooltip integration and formatting techniques that help users explore geographic information through interactive map experiences. This project serves as a practical reference for developers building location-aware applications with customizable map markers.
 
-**Examples**: https://blazor.syncfusion.com/demos/maps/marker?theme=bootstrap5  
+**Examples**: https://blazor.syncfusion.com/demos/maps/marker?theme=fluent2
 
 **Documentation**: https://help.syncfusion.com/chart-sdk/blazor/maps/markers
 
@@ -21,40 +21,37 @@ This sample demonstrates marker rendering and customization using the Syncfusion
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the solution file:
+* Checkout this project to a location in your disk.
+* Open the project (`CustomizingMarkersInMap.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-   `CustomizingMarkersInMap.sln`
+**Visual Studio Code**:
 
-3. Restore NuGet packages.
-4. Set the startup project 
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomizingMarkersInMap.csproj` file is located.
+* Restore the project dependencies:
 
-**Visual Studio Code**
+```bash
+dotnet restore
+```
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the directory containing `.csproj` file.
-4. Restore the NuGet packages by running the following command:
-   ```bash
-   dotnet restore
-   ```
-5. Build the application by running the following command:
-   ```bash
-   dotnet build
-   ```
-6. Run the application by executing the following command:
-   ```bash
-   dotnet run
-   ```
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
